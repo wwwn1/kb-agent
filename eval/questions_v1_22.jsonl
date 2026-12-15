@@ -1,0 +1,22 @@
+{"question":"RAG 的基本流程是什么？","expected_sources":["rag-basics.md"],"expected_keywords":["切分","检索","生成"],"type":"single"}
+{"question":"RAG 常见的失败模式有哪些？","expected_sources":["rag-basics.md"],"expected_keywords":["切分","检索","引用"],"type":"single"}
+{"question":"Embedding 的相似度度量有哪些？","expected_sources":["embedding-vector-db.md"],"expected_keywords":["余弦相似度","点积","欧氏距离"],"type":"single"}
+{"question":"BGE 系列有哪些常用的 embedding 模型？","expected_sources":["embedding-vector-db.md"],"expected_keywords":["bge-small-zh-v1.5","bge-base-zh","bge-m3"],"type":"single"}
+{"question":"FAISS、Chroma、Milvus 分别适合什么场景？","expected_sources":["embedding-vector-db.md"],"expected_keywords":["本地","原型","服务化"],"type":"single"}
+{"question":"文本切分时 chunk 大小和 overlap 怎么定？","expected_sources":["chunking-strategies.md"],"expected_keywords":["300","800","10%","20%"],"type":"single"}
+{"question":"为什么切分时标题要参与向量化？","expected_sources":["chunking-strategies.md"],"expected_keywords":["标题","主题词","embedding"],"type":"single"}
+{"question":"RAG prompt 的要点有哪些？","expected_sources":["prompt-engineering.md"],"expected_keywords":["只根据资料","拒答","编号","引用"],"type":"single"}
+{"question":"如何防止 prompt 注入？","expected_sources":["prompt-engineering.md"],"expected_keywords":["system prompt","分隔符","资料","指令"],"type":"single"}
+{"question":"DeepSeek 常用哪些模型？","expected_sources":["deepseek-api.md"],"expected_keywords":["deepseek-chat","deepseek-reasoner"],"type":"single"}
+{"question":"DeepSeek API 在 RAG 中 temperature 建议设多少？","expected_sources":["deepseek-api.md"],"expected_keywords":["0.1","0.3"],"type":"single"}
+{"question":"LangChain、LlamaIndex 和 LangGraph 怎么选？","expected_sources":["langchain-llamaindex.md"],"expected_keywords":["RAG 原型","多工具","LangGraph"],"type":"single"}
+{"question":"ReAct 循环由哪几个步骤组成？","expected_sources":["agent-react.md"],"expected_keywords":["Thought","Action","Observation"],"type":"single"}
+{"question":"如何避免 Agent 死循环？","expected_sources":["agent-react.md"],"expected_keywords":["最大步数","超时","重复"],"type":"single"}
+{"question":"Agent 记忆分为哪几类？","expected_sources":["agent-memory.md"],"expected_keywords":["短期记忆","工作记忆","长期记忆"],"type":"single"}
+{"question":"上下文超长时，Agent 记忆怎么处理？","expected_sources":["agent-memory.md"],"expected_keywords":["截断","摘要","检索式记忆"],"type":"single"}
+{"question":"怎么减少幻觉？","expected_sources":["hallucination-citations.md"],"expected_keywords":["只根据资料","拒答","引用","校验"],"type":"single"}
+{"question":"引用溯源怎么做？","expected_sources":["hallucination-citations.md"],"expected_keywords":["metadata","编号","来源"],"type":"single"}
+{"question":"RAG 评估集应该怎么设计？","expected_sources":["evaluation.md"],"expected_keywords":["30 条","单文档","无答案"],"type":"single"}
+{"question":"如何避免评估自欺？","expected_sources":["evaluation.md"],"expected_keywords":["固定","如实","同一套题"],"type":"single"}
+{"question":"DeepSeek 的 CEO 是谁？","expected_sources":[],"expected_keywords":[],"type":"unanswerable"}
+{"question":"成都明天会下雨吗？","expected_sources":[],"expected_keywords":[],"type":"unanswerable"}

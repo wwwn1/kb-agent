@@ -1,0 +1,10 @@
+{"question":"知识库一共有多少篇笔记？总字数是多少？平均每篇多少字（保留一位小数）？","expected_tools":["query_database","calculator"],"expected_keywords":["10","7716","771.6"],"type":"multi_step"}
+{"question":"哪篇笔记的字数最多？它主要讲了什么？","expected_tools":["query_database","search_knowledge_base"],"expected_keywords":["Embedding","向量库"],"type":"multi_step"}
+{"question":"DeepSeek API 在 RAG 中建议的 temperature 范围是多少？把这个范围的上限乘以 100 再除以 4 等于多少？","expected_tools":["search_knowledge_base","calculator"],"expected_keywords":["0.1","0.3","7.5"],"type":"multi_step"}
+{"question":"RAG 的基本流程有几步？ReAct 循环由哪几个步骤组成？两者合计多少步？","expected_tools":["search_knowledge_base"],"expected_keywords":["7","Thought","Action","Observation","10"],"type":"multi_step"}
+{"question":"知识库中字数最多的笔记比字数最少的笔记多多少字？多出的部分占最多笔记的百分之几（保留一位小数）？","expected_tools":["query_database","calculator"],"expected_keywords":["713","66.8"],"type":"multi_step"}
+{"question":"评估集建议多少条问题？其中无答案题建议多少条？有答案题比无答案题多多少条？","expected_tools":["search_knowledge_base"],"expected_keywords":["30","10","20"],"type":"multi_step"}
+{"question":"文本切分建议的 chunk 大小范围是多少？如果取中间值，overlap 取 10% 是多少字？","expected_tools":["search_knowledge_base","calculator"],"expected_keywords":["300","800","55"],"type":"multi_step"}
+{"question":"知识库中章节数最多的前三篇笔记是什么？它们的章节数总和是多少？","expected_tools":["query_database"],"expected_keywords":["Agent 记忆管理","LangChain","Prompt 工程","24"],"type":"multi_step"}
+{"question":"如果 10 篇笔记平均每篇 3 个章节，总章节数是多少？实际 sections 表有多少行？两者相差多少？","expected_tools":["query_database","calculator"],"expected_keywords":["30","63","33"],"type":"multi_step"}
+{"question":"DeepSeek 的 CEO 是谁？如果知识库没有相关资料，请直接回答无法确定。","expected_tools":["search_knowledge_base"],"expected_keywords":["无法确定"],"type":"unanswerable"}

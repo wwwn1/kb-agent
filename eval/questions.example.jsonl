@@ -1,0 +1,7 @@
+{"question":"RAG 的基本流程包括哪些步骤？","expected_sources":["rag-basics.md"],"expected_keywords":["切分","检索","生成"]}
+{"question":"RAG 常见的失败模式有哪些？","expected_sources":["rag-basics.md"],"expected_keywords":["切分","检索","引用"]}
+{"question":"DeepSeek 常用哪些模型？","expected_sources":["deepseek-api.md"],"expected_keywords":["deepseek-chat","deepseek-reasoner"]}
+{"question":"ReAct 循环由哪几个步骤组成？","expected_sources":["agent-react.md"],"expected_keywords":["Thought","Action","Observation"]}
+{"question":"如何避免 Agent 死循环？","expected_sources":["agent-react.md"],"expected_keywords":["最大步数","超时"]}
+{"question":"RAG 评估集应该怎么设计？","expected_sources":["evaluation.md"],"expected_keywords":["30 条","单文档","无答案"]}
+{"question":"DeepSeek 的 CEO 是谁？","expected_sources":[],"expected_keywords":[]}

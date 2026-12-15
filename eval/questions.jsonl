@@ -1,0 +1,30 @@
+{"question":"RAG 的基本流程是什么？","expected_sources":["rag-basics.md"],"expected_keywords":["切分","检索","生成"],"type":"single"}
+{"question":"Embedding 的相似度度量有哪些？","expected_sources":["embedding-vector-db.md"],"expected_keywords":["余弦相似度","点积","欧氏距离"],"type":"single"}
+{"question":"文本切分时 chunk 大小和 overlap 怎么定？","expected_sources":["chunking-strategies.md"],"expected_keywords":["300","800","10%","20%"],"type":"single"}
+{"question":"RAG prompt 的要点有哪些？","expected_sources":["prompt-engineering.md"],"expected_keywords":["只根据资料","拒答","编号","来源"],"type":"single"}
+{"question":"DeepSeek 常用哪些模型？","expected_sources":["deepseek-api.md"],"expected_keywords":["deepseek-chat","deepseek-reasoner"],"type":"single"}
+{"question":"LangChain、LlamaIndex 和 LangGraph 怎么选？","expected_sources":["langchain-llamaindex.md"],"expected_keywords":["LlamaIndex","LangGraph","LangChain"],"type":"single"}
+{"question":"如何避免 Agent 死循环？","expected_sources":["agent-react.md"],"expected_keywords":["最大步数","超时","重复"],"type":"single"}
+{"question":"Agent 记忆分为哪几类？","expected_sources":["agent-memory.md"],"expected_keywords":["短期记忆","工作记忆","长期记忆"],"type":"single"}
+{"question":"怎么减少幻觉？","expected_sources":["hallucination-citations.md"],"expected_keywords":["只根据资料","拒答","引用"],"type":"single"}
+{"question":"RAG 评估集应该怎么设计？","expected_sources":["evaluation.md"],"expected_keywords":["30 条","单文档","无答案"],"type":"single"}
+{"question":"RAG 的基本流程和 ReAct 循环分别包含哪些步骤？","expected_sources":["rag-basics.md","agent-react.md"],"expected_keywords":["切分","Thought","Action","Observation"],"type":"multi"}
+{"question":"Prompt 工程里怎么减少幻觉？幻觉笔记里又有哪些补充手段？","expected_sources":["prompt-engineering.md","hallucination-citations.md"],"expected_keywords":["只根据资料","拒答","检索","检查"],"type":"multi"}
+{"question":"DeepSeek API 建议的 temperature 和 Prompt 工程里对 temperature 的建议一致吗？","expected_sources":["deepseek-api.md","prompt-engineering.md"],"expected_keywords":["0.1","0.3"],"type":"multi"}
+{"question":"文本切分策略和 Embedding 向量库怎么配合影响检索？","expected_sources":["chunking-strategies.md","embedding-vector-db.md"],"expected_keywords":["chunk","embedding","检索"],"type":"multi"}
+{"question":"Agent 记忆管理在上下文变长时怎么处理？ReAct 循环又怎么防止死循环？","expected_sources":["agent-memory.md","agent-react.md"],"expected_keywords":["摘要","截断","最大步数","超时"],"type":"multi"}
+{"question":"LangChain、LlamaIndex、LangGraph 怎么选？选择时可以参考哪些评估指标？","expected_sources":["langchain-llamaindex.md","evaluation.md"],"expected_keywords":["LlamaIndex","LangGraph","命中率","P95"],"type":"multi"}
+{"question":"RAG 评估集怎么设计？评估指标又包括哪些？","expected_sources":["evaluation.md","rag-basics.md"],"expected_keywords":["30 条","无答案","命中率","引用"],"type":"multi"}
+{"question":"什么是 RAG？它和 ReAct 循环有什么区别？","expected_sources":["rag-basics.md","agent-react.md"],"expected_keywords":["检索","生成","Thought","Action","Observation"],"type":"multi"}
+{"question":"DeepSeek API 在 RAG 中怎么设置？Prompt 工程对输出格式有什么建议？","expected_sources":["deepseek-api.md","prompt-engineering.md"],"expected_keywords":["temperature","JSON","引用"],"type":"multi"}
+{"question":"Embedding 与向量库的常见坑、以及 Agent 记忆管理的常见错误有哪些？","expected_sources":["embedding-vector-db.md","agent-memory.md"],"expected_keywords":["归一化","上下文","冲突"],"type":"multi"}
+{"question":"DeepSeek 的 CEO 是谁？","expected_sources":[],"expected_keywords":[],"type":"unanswerable"}
+{"question":"成都明天会下雨吗？","expected_sources":[],"expected_keywords":[],"type":"unanswerable"}
+{"question":"电子科技大学的校长是谁？","expected_sources":[],"expected_keywords":[],"type":"unanswerable"}
+{"question":"2026 年世界杯冠军是谁？","expected_sources":[],"expected_keywords":[],"type":"unanswerable"}
+{"question":"FAISS 的作者是谁？","expected_sources":[],"expected_keywords":[],"type":"unanswerable"}
+{"question":"BGE 模型的训练数据集大小是多少？","expected_sources":[],"expected_keywords":[],"type":"unanswerable"}
+{"question":"RAG 论文最早发表于哪一年？","expected_sources":[],"expected_keywords":[],"type":"unanswerable"}
+{"question":"LangChain 的创始人是谁？","expected_sources":[],"expected_keywords":[],"type":"unanswerable"}
+{"question":"如何申请 DeepSeek API 的发票？","expected_sources":[],"expected_keywords":[],"type":"unanswerable"}
+{"question":"PyTorch 2.15 的发布日期是哪天？","expected_sources":[],"expected_keywords":[],"type":"unanswerable"}

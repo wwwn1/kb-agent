@@ -1,0 +1,13 @@
+.env
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+data/index/
+data/agent.db
+data/agent.db.tmp
+eval/results/
+logs/
+*.log

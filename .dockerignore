@@ -1,0 +1,13 @@
+.env
+.venv
+.venv*/
+__pycache__
+*.pyc
+.pytest_cache
+.git
+data/index
+data/agent.db
+data/agent.db.tmp
+logs
+eval/results
+*.log
