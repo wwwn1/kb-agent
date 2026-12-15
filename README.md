@@ -2,6 +2,8 @@
 
 一个从零实现的 RAG / Agent 知识库助手，作为 Agent 开发岗的转型项目。
 
+GitHub：https://github.com/wwwn1/kb-agent
+
 **当前状态：Week 5 完成 — 30 条评估集 + 多样性重排优化 + EVAL.md + 演示脚本 + 简历素材**
 
 ## 它做什么
